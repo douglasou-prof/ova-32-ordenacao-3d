@@ -106,3 +106,5 @@ O projeto é publicado na Vercel e vinculado a este repositório: cada `push` na
 
 Uso educacional livre, com atribuição ao autor e à instituição. É vedado o uso comercial
 do conteúdo sem autorização.
+
+_Última verificação automática: branch padrão `main`._
